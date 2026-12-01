@@ -43,18 +43,55 @@ To control the status of the given lamp by using two-way switches.
 8. Screw the accessories on the board and switch on the supply.
 9. Test the circuit for all possible combinations of switch positions.
 
-## A. DIRECT CONNECTION
+## A. DIRECT CONNECTION   
+
+
+
+
+
+
+
+
+
 <img width="1226" height="1280" alt="WhatsApp Image 2026-11-29 at 5 56 37 PM" src="https://github.com/user-attachments/assets/458db66c-c2eb-4724-b761-c3521cea2692" />
 
 ## B. CROSS CONNECTION
+
+
+
+
+
+
+
+
+
+
 <img width="1055" height="946" alt="WhatsApp Image 2026-11-29 at 5 56 38 PM" src="https://github.com/user-attachments/assets/2307e347-4cf2-4637-a0b7-ff50159422ca" />
 
 ## SIMULATION USING PROTEUS
+
+
+
+
+
+
+
+
+
 
 ### A. Direct connection – simulation
 <img width="1453" height="620" alt="EXP 3 EXNOR" src="https://github.com/user-attachments/assets/7301b2d3-ed02-4ee4-a96c-1d9e49e2d9cf" />
 
 ### B. Cross connection – simulation
+
+
+
+
+
+
+
+
+
 <img width="1078" height="526" alt="EXP 3 EXOR" src="https://github.com/user-attachments/assets/c1b6afef-cc96-49a6-8c70-068864210c53" />
 
 ## RESULT
